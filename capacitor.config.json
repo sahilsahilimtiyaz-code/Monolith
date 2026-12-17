@@ -1,0 +1,10 @@
+{
+  "appId": "app.monolith.focus",
+  "appName": "MONOLITH",
+  "webDir": "dist",
+  "backgroundColor": "#050507",
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}

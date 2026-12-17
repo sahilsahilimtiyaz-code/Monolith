@@ -1,0 +1,6 @@
+{
+  "name": "MONOLITH",
+  "description": "Obsidian luxury client-side focus timer, procedural Web Audio soundscape engine, and strict distraction-lock workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
